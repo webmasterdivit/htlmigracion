@@ -1,0 +1,14 @@
+/*
+Theme Name: Custom Theme
+Theme URI: http://example.com/
+Author: Your Name
+Author URI: http://example.com/
+Description: Tema personalizado para WordPress en Docker
+Version: 1.0
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    color: #222;
+}
